@@ -1,6 +1,6 @@
 # BoneVoyage · 근위 상완골 골절의 3D 시각화
 
-*King’s College London · Biomedical Engineering · Group 12*
+*King’s College London · Biomedical Engineering*
 
 어깨 가까이에서 위팔뼈가 여러 조각으로 부러지면 CT 단면을 넘겨 보면서 각 조각이 어느 방향으로 돌아갔는지 머릿속으로 맞춰야 합니다. BoneVoyage는 이 조각들을 화면에서 직접 떼어 보고 돌려 볼 수 있도록 만든 팀 프로젝트입니다.
 
