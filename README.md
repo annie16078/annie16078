@@ -8,6 +8,8 @@
 
 *BEng dissertation · April 2026 · MATLAB SimBiology*
 
+[졸업논문 원문 읽기 · Full dissertation (PDF)](https://github.com/annie16078/annie16078/blob/main/Dissertation.pdf)
+
 **연구 질문**  
 두 신경내분비종양 세포주가 같은 방사성의약품을 흡수하더라도, 세포막·세포질·핵에 머무르는 양상은 어떻게 다를까?
 
