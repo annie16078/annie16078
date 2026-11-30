@@ -4,7 +4,7 @@
 
 어깨 가까이에서 위팔뼈가 여러 조각으로 부러지면 CT 단면을 넘겨 보면서 각 조각이 어느 방향으로 돌아갔는지 머릿속으로 맞춰야 합니다. BoneVoyage는 이 조각들을 화면에서 직접 떼어 보고 돌려 볼 수 있도록 만든 프로젝트입니다.
 
-[BoneVoyage 프로젝트 포스터 (PowerPoint)](./BoneVoyage-Poster.pptx)
+[BoneVoyage 프로젝트 포스터 (PDF)](./BoneVoyage-Poster.pdf)
 
 ## CT에서 3D 모델까지
 
