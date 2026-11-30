@@ -1,4 +1,4 @@
-# BoneVoyage · 근위 상완골 골절의 3D 시각화
+# 근위 상완골 골절의 3D 시각화
 
 *King’s College London · Biomedical Engineering*
 
