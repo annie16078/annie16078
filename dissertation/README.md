@@ -8,7 +8,7 @@ King’s College London에서 생체의공학을 전공했습니다. 졸업연�
 
 *BEng dissertation · April 2026 · MATLAB SimBiology*
 
-[졸업논문 원문 읽기 · Full dissertation (PDF)](https://github.com/annie16078/annie16078/blob/main/Dissertation.pdf)
+[졸업논문 원문 읽기 · Full dissertation (PDF)](./Dissertation.pdf)
 
 **연구 배경**  
 알파 입자는 이동 거리가 짧아 방사성의약품이 세포 안 어디에 머무르는지가 중요합니다. 이 연구에서는 두 신경내분비종양 세포주(BON1+SSTR2, AR42J)에서 같은 방사성의약품의 분포가 시간에 따라 어떻게 달라지는지 비교했습니다.
