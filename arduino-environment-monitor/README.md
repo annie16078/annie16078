@@ -2,7 +2,21 @@
 
 온도와 습도, 공기질 센서값, 주변 밝기를 한 장치에서 확인할 수 있도록 구성한 메카트로닉스 프로젝트입니다. Arduino Mega가 센서값을 읽어 LCD에 표시하고, 어느 항목이 설정 범위를 벗어났는지 개별 LED로 알려줍니다.
 
-[Arduino 스케치](./MECH_Project.ino) · [Fritzing 회로도](./Mech_Project_Fritz.fzz)
+[Arduino 스케치](./MECH_Project.ino) · [Fritzing 배선 파일 다운로드 (.fzz)](https://github.com/annie16078/annie16078/raw/refs/heads/main/arduino-environment-monitor/Mech_Project_Fritz.fzz)
+
+## 주요 부품 연결
+
+스케치에서 사용하는 신호 핀을 요약했습니다. 전체 배선은 위 파일을 Fritzing에서 열면 볼 수 있습니다.
+
+| 부품 | Arduino Mega 핀 |
+| --- | --- |
+| DHT11 온습도 센서 | D2 |
+| 광저항 · MQ-135 공기질 센서 | A0 · A1 |
+| 팬 제어 · 부저 | D6 · D7 |
+| LCD | D22–D27 |
+| 키패드 | 행 D30–D33, 열 D34–D37 |
+| 온도 · 습도 · 공기질 · 밝기 경보 LED | 각각 D40–D43 |
+| SD 카드 칩 선택(CS) | D53 |
 
 ## 측정에서 제어까지
 
