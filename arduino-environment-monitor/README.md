@@ -2,6 +2,8 @@
 
 온도와 습도, 공기질 센서값, 주변 밝기를 한 장치에서 확인할 수 있도록 구성한 메카트로닉스 프로젝트입니다. Arduino Mega가 센서값을 읽어 LCD에 표시하고, 어느 항목이 설정 범위를 벗어났는지 개별 LED로 알려줍니다.
 
+![Arduino Mega에 센서와 LCD, 키패드를 연결한 Fritzing 배선도](./arduino-breadboard.png)
+
 [Arduino 스케치](./MECH_Project.ino) · [Fritzing 배선 파일 다운로드 (.fzz)](https://github.com/annie16078/annie16078/raw/refs/heads/main/arduino-environment-monitor/Mech_Project_Fritz.fzz)
 
 ## 주요 부품 연결
