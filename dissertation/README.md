@@ -1,4 +1,5 @@
-# Minyoung Cha
+Minyoung Cha
+============
 
 **Biomedical Engineering BEng · King’s College London**
 
