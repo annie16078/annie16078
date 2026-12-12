@@ -48,7 +48,7 @@ All four models used the same five stratified outer folds. An inner three-fold s
 
 ## 실행 방법
 
-Python 3.13 환경에서 이 폴더를 열고 아래 명령을 실행한 뒤 노트북의 모든 셀을 순서대로 실행합니다.
+Python에서 이 폴더를 열고 아래 명령을 실행한 뒤 노트북의 모든 셀을 순서대로 실행합니다.
 
 ```bash
 python -m pip install -r requirements.txt
