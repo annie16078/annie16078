@@ -57,4 +57,4 @@ python -m pip install -r requirements.txt
 jupyter lab recurrence-prediction.ipynb
 ```
 
-노트북에 저장된 표와 그래프는 수업용 원본 데이터로 계산했습니다. 개별 기록은 공개본에서 제외했습니다. `datasets/` 폴더가 없으면 synthetic data로 실행되며, 출력에는 `Synthetic demo`가 표시됩니다. 원본 파일을 보유한 경우 `datasets/`에 `dataset.csv`, `labels.csv`, `names.csv`를 넣으면 위 결과를 재현할 수 있습니다.
+노트북에 저장된 표와 그래프는 원본 데이터로 계산했습니다. 개별 기록은 공개본에서 제외했습니다. `datasets/` 폴더가 없으면 synthetic data로 실행되며, 출력에는 `Synthetic demo`가 표시됩니다. 원본 파일을 보유한 경우 `datasets/`에 `dataset.csv`, `labels.csv`, `names.csv`를 넣으면 위 결과를 재현할 수 있습니다.
