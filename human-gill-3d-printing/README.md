@@ -13,9 +13,11 @@ Human Gill · 수중 호흡을 상상한 3D 프린팅 해부 모형
 
 ## 설계와 제작
 
-저는 물고기의 아가미를 사람 몸에 그대로 옮기는 대신, 물이 드나드는 통로를 새로 설계하자는 아이디어를 제안했습니다. 팀에서 처음 구상한 모형은 투명한 재료 너머로 내부 구조가 보이는 형태였습니다. 부식 주형법은 제작 과정이 복잡했고, 투명 레진으로 출력해도 겹쳐 있는 관을 구별하기 어려웠습니다.
+어류의 아가미 구조에 착안해 흉곽 내에 물이 흐르는 별도의 통로를 제안했습니다. 초기에는 관람자가 물의 유입 지점부터 배출 지점까지 내부 경로를 한눈에 볼 수 있는 투명 모형을 구상했습니다.
 
-저는 전시까지 남은 시간과 관람자가 구분해야 할 구조를 기준으로 제작 방식을 비교했습니다. 최종 전시에서는 관을 3D 프린팅하고 초록·빨강·파랑으로 나눠 칠해 각각의 경로를 눈으로 따라갈 수 있도록 했습니다.
+전시 일정과 내부 구조의 가시성을 기준으로 제작 방식을 비교했습니다. 부식 주형법은 공정이 복잡해 기한 내에 완성하기 어려웠고, 투명 레진으로 출력한 모형은 관이 겹치는 구간에서 개별 경로가 뚜렷하게 드러나지 않았습니다.
+
+최종 전시 모형에서는 3D 프린팅한 관을 물의 이동 경로에 따라 초록색, 빨간색, 파란색으로 도색했습니다. 각 경로의 시작점부터 끝점까지 같은 색을 적용해 관람자가 여러 관이 교차하는 지점에서도 물의 흐름을 따라갈 수 있도록 했습니다.
 
 <p align="center">
   <img src="./airway-3d-model.jpg" width="53%" alt="3D 프린팅 소프트웨어에서 본 기관과 좌우 기관지의 분지 구조">
@@ -27,6 +29,6 @@ Human Gill · 수중 호흡을 상상한 3D 프린팅 해부 모형
 <details>
 <summary>Read the project summary in English</summary>
 
-Our team designed and 3D-printed a speculative anatomical model of how water might travel through the human body during underwater breathing. I proposed a separate network of water channels and helped choose a fabrication method for the exhibition. We colour-coded the printed tubes so visitors could trace each route through the model.
+Human Gill is a team project exploring how water might flow through the human thorax during underwater breathing. Design contributions included proposing a separate network of water channels inspired by fish gills and comparing fabrication methods for the exhibition. Corrosion casting was too time-consuming for the exhibition schedule, and the transparent resin print made overlapping channels difficult to distinguish. The team colour-coded the 3D-printed tubes in green, red and blue so that visitors could trace each route through the model.
 
 </details>
