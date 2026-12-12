@@ -42,7 +42,7 @@ This project builds on a biomedical engineering assignment. The original data co
 
 Logistic regression and the random forest both achieved 76.3% accuracy. The forest detected 72 of 93 recurrences, three more than logistic regression, but also produced three additional false positives. AdaBoost achieved 75.3% accuracy and the neural network achieved 70.7%.
 
-All four models used the same five stratified outer folds. An inner three-fold search tuned the first three models, with scaling fitted within the relevant training partitions. The neural network used the original hidden-layer sizes and fixed training settings. These results describe internal validation on 198 records. The target was recorded recurrence status, with no specified prediction horizon.
+All four models used the same five stratified outer folds. An inner three-fold search tuned the first three models, with scaling fitted within the relevant training partitions. The neural network used the original hidden-layer sizes and fixed training settings. These results describe internal validation on 198 records.
 
 </details>
 
