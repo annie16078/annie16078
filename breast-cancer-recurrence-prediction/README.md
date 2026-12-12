@@ -25,8 +25,6 @@ Logistic Regression과 Random Forest는 모두 198건 중 151건을 정확히 �
 
 ## 분석과 검증
 
-*Machine Learning for Biomedical Applications* 과제에서 작성한 코드를 바탕으로 네 모델을 동일한 조건에서 평가하도록 검증 방식을 재설계했습니다.
-
 Principal Component Analysis (PCA) 결과, PC1과 PC2가 전체 분산의 56.2%를 설명했습니다. 각 변수와 재발 여부의 연관성을 비교했을 때 ANOVA F-statistic은 Worst Radius(67.58)와 Worst Perimeter(64.87)에서 가장 높았습니다.
 
 네 모델에 동일한 stratified 5-fold cross-validation을 적용했습니다. 매번 4개 fold로 학습하고 나머지 1개 fold에서 성능을 평가했습니다. Logistic Regression, Random Forest, AdaBoost의 hyperparameter는 학습 데이터 안에서만 3-fold cross-validation으로 선택했습니다. 각 단계에서 StandardScaler는 학습에 사용하는 데이터로만 평균과 표준편차를 계산했습니다.
