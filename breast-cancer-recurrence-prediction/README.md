@@ -33,8 +33,6 @@ Logistic Regression, Random Forest, AdaBoost의 세부 설정은 학습 데이�
 
 Neural Network는 기존 PyTorch 모델의 구조를 유지해 scikit-learn으로 다시 구현했습니다. 세 개의 히든 레이어에 뉴런을 각각 32개, 16개, 4개 배치했습니다. 평가 그룹을 바꿀 때마다 모델을 초기화한 뒤 학습 데이터 전체를 50회 반복 학습했습니다.
 
-원본 데이터에는 추적 관찰 기간과 재발까지 걸린 시간이 기록돼 있지 않아 재발 여부만 예측했습니다.
-
 <details>
 <summary>Read the project summary in English</summary>
 
