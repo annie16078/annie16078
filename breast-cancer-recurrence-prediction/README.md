@@ -48,16 +48,9 @@ All four models used the same five stratified outer folds. An inner three-fold s
 
 ## 실행 방법
 
-위 표와 그래프는 원본 데이터 198건을 분석한 결과입니다. 개별 환자 기록은 공개 저장소에서 제외했습니다.
-
-- 내려받은 코드를 바로 실행하면 합성 데이터가 자동으로 생성되고 결과에 `Synthetic demo`가 표시됩니다.
-- 원본 데이터로 결과를 재현하려면 실행 전에 프로젝트 폴더 안에 `datasets/` 폴더를 만들고 `dataset.csv`, `labels.csv`, `names.csv`를 넣습니다. 이때 결과에는 `Original data`가 표시됩니다.
-
-터미널에서 프로젝트 폴더로 이동한 뒤 아래 명령을 순서대로 실행합니다.
-
 ```bash
 python -m pip install -r requirements.txt
 jupyter lab recurrence-prediction.ipynb
 ```
 
-JupyterLab에서 `recurrence-prediction.ipynb` 파일이 열리면 `Run → Run All Cells`를 선택해 전체 코드를 실행합니다.
+원본 데이터는 공개 대상에서 제외했으며, 별도의 데이터 파일 없이도 합성 데이터를 이용해 분석 과정을 실행할 수 있습니다.
