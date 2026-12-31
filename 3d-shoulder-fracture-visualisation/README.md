@@ -1,31 +1,42 @@
-근위 상완골 골절의 3D 시각화
-=================
+# BoneVoyage · Viewing a shoulder fracture in 3D
 
-*King’s College London · Biomedical Engineering*
+*Biomedical Engineering team project, King’s College London*
 
-정형외과 의사는 근위 상완골 골절 수술을 계획할 때 각 골편의 전위 방향과 회전 정도를 평가합니다. 하나의 골편이 여러 CT 단면에 걸쳐 나타나기 때문에, 골편이 많을수록 2차원 단면 영상만으로는 골편 간의 위치 관계를 입체적으로 파악하기 어렵습니다.
+A single bone fragment can appear on several CT slices. When several fragments overlap in the same view, it can be hard to tell how far each one has shifted or turned. Our team built BoneVoyage to help orthopaedic surgeons examine a proximal humerus fracture in 3D before surgery.
 
-이러한 이슈를 해결하고자 시작한 BoneVoyage 프로젝트는 정형외과 의사의 수술 전 골절 평가를 돕는 의료 보조 기기 개발에 초점을 맞췄습니다. 의사는 CT 영상으로 재구성한 3D 모델에서 골편을 하나씩 분리하고 회전시켜 골절면을 여러 각도에서 관찰할 수 있습니다.
+[View the project poster (PDF)](./BoneVoyage-Poster.pdf)
 
-[BoneVoyage 프로젝트 포스터 (PDF)](./BoneVoyage-Poster.pdf)
+## From CT slices to an interactive model
 
-## CT에서 3D 모델까지
+We segmented the fragments in 3D Slicer and smoothed their surfaces in Blender, taking care to preserve the shape of the fracture faces. I implemented the zoom, rotation and translation controls in Unity. In the viewer, users can move one fragment away from the others and turn it to see a surface that was hidden from view.
 
-3D Slicer에서 CT 영상을 골편별로 분할한 뒤, Blender에서 골절면의 형태를 보존하면서 각 골편의 표면을 다듬었습니다. Unity로 골편별 이동 및 회전 기능을 구현하고 Looking Glass 디스플레이와 연동했습니다. 의사는 별도의 헤드셋 없이도 시점을 바꿔 가며 골편의 상대적인 위치와 깊이를 확인할 수 있습니다.
+We connected the viewer to a Looking Glass display so users could see the relative depth of the fragments without a headset.
 
-## 영상 분할의 한계와 향후 검증
+## Where the model needed correction
 
-골편의 얇은 가장자리에서는 CT값이 분할 임계값보다 낮아 경계 일부가 누락됐습니다. 누락된 부분은 수동으로 보정했습니다.
+At the thinnest edges of some fragments, CT values fell below the segmentation threshold. We restored the missing outlines by hand. We built the prototype from a single patient’s scan. To assess how reliably the same threshold captures fragment boundaries, we would need to test it across a wider range of fracture patterns.
 
-시제품 개발에는 단일 케이스의 CT 영상을 사용했습니다. 향후에는 골절 양상이 다른 여러 케이스에 동일한 기준을 적용해 각 골편의 경계가 얼마나 정확하게 재현되는지 평가할 필요가 있습니다.
+---
 
 <details>
-<summary>Read the project summary in English</summary>
+<summary><strong>한국어로 읽기</strong></summary>
 
-Our team developed BoneVoyage, a prototype 3D visualisation system designed to help orthopaedic surgeons assess proximal humeral fractures before surgery. When a fracture involves multiple fragments, it can be difficult to judge their relative positions and orientations from 2D CT slices alone.
+## BoneVoyage · 근위 상완골 골절의 3D 시각화
 
-We segmented individual fragments in 3D Slicer, refined their surfaces in Blender and used Unity to let surgeons separate, move and rotate each fragment. A Looking Glass display provided a 3D view without a headset.
+*King’s College London 의공학 팀 프로젝트*
 
-Thin fracture edges that fell below the segmentation threshold required manual correction. We built the prototype using CT data from a single case. Further testing across different fracture patterns is needed to assess how accurately the same segmentation criteria reproduce fragment boundaries.
+CT에서는 골편 하나가 여러 단면에 걸쳐 보입니다. 한 화면에 여러 골편이 겹쳐 보이면 각각 얼마나 이동하고 회전했는지 파악하기 어렵습니다. 저희 팀은 정형외과 의사가 수술 전에 근위 상완골 골절 부위를 입체적으로 살펴볼 수 있도록 BoneVoyage를 만들었습니다.
+
+[프로젝트 포스터 보기 (PDF)](./BoneVoyage-Poster.pdf)
+
+### CT 영상에서 골편을 분리하고 움직이기까지
+
+팀에서 3D Slicer로 골편을 하나씩 분리한 뒤, 골절면의 형태를 최대한 유지하며 Blender로 표면을 다듬었습니다. 저는 Unity에서 확대·축소, 회전, 이동 기능을 구현했습니다. 골편 하나를 따로 떼어 돌려 보면 옆 골편에 가려져 있던 골절면까지 확인할 수 있습니다.
+
+헤드셋을 쓰지 않고도 골편 사이의 깊이 차이를 볼 수 있도록 Looking Glass 디스플레이에 연결했습니다.
+
+### 직접 보정한 부분과 검증 범위
+
+일부 골편의 얇은 가장자리에서 CT값이 분할 기준보다 낮아 윤곽이 끊겼습니다. 이 부분은 팀에서 수작업으로 보정했습니다. 시제품에는 환자 한 명의 CT 영상을 사용했습니다. 같은 기준으로 골편의 경계를 얼마나 정확히 재현할 수 있는지 판단하려면 골절 양상이 다른 사례에도 적용해 볼 필요가 있습니다.
 
 </details>
