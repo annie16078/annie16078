@@ -75,15 +75,13 @@ footer .shell{padding:22px 0;justify-content:space-between;gap:14px}
 
 .education+ p {margin:0}
 .award {display:flex;flex-wrap:wrap;gap:.15rem 1.4rem;color:var(--body);margin:.2rem 0 .75rem}
-.score {color:var(--muted)}
-.score strong {color:var(--ink);font-variant-numeric:tabular-nums}
 #education h4 {font-size:.92rem;margin:.9rem 0 .25rem;color:var(--ink)}
 .modules {columns:2;column-gap:2rem;margin:.2rem 0 .55rem;padding:0;list-style:none;font-size:.9rem;line-height:1.5}
 .modules li {padding:.16rem 0 .16rem .85rem;position:relative;break-inside:avoid}
 .modules li::before {content:"";position:absolute;left:0;top:.74rem;border-radius:50%;width:4px;height:4px;background:var(--teal)}
 .more-modules {border-top:1px solid var(--rule);margin-top:.75rem;padding-top:.55rem}
 .more-modules summary {cursor:pointer;color:var(--teal);font-size:.88rem;font-weight:600;width:fit-content}
-@media(max-width:650px){.modules{columns:1}.score{width:100%}}
+@media(max-width:650px){.modules{columns:1}}
 </style>
 </head>
 <body id="top">
@@ -121,7 +119,7 @@ footer .shell{padding:22px 0;justify-content:space-between;gap:14px}
       <h2><span lang="en">Education</span><span lang="ko">학력</span></h2>
       <div class="education"><h3>King’s College London</h3><time datetime="2026">2023–2026</time></div>
       <p><span lang="en">BEng (Hons) Biomedical Engineering</span><span lang="ko">의공학 학사 (BEng Hons)</span></p>
-      <div class="award">Upper Second Class Honours (2:1)<span class="score"><span lang="en">Final overall score</span><span lang="ko">최종 성적</span> <strong>63.13/100</strong></span></div>
+      <div class="award">Upper Second Class Honours (2:1)</div>
       <h4><span lang="en">Selected modules</span><span lang="ko">주요 이수 과목</span></h4>
       <ul class="modules"><li>Mechatronics</li><li>Medical Imaging</li><li>3D Clinical Anatomy</li><li>Machine Learning for Biomedical Applications</li><li>Signals and Systems</li><li>Signal and Image Processing</li><li>Modelling Flow and Transport</li><li>Human Movement: Mechanics and Rehabilitation Technology</li></ul>
       <details class="more-modules">
