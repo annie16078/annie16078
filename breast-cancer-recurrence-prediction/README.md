@@ -2,11 +2,15 @@
 
 *Biomedical Engineering, King’s College London*
 
-Logistic regression and random forest each classified 151 of 198 records correctly. I wanted to see which cases they missed. Of the 93 recorded recurrences, the random forest detected 72 and logistic regression detected 69. The random forest also flagged three more of the 105 non-recurrences incorrectly.
+When I put the four models side by side, two of them landed on exactly the same accuracy. Logistic regression and random forest each got 151 of 198 records right. What I wanted to know next was how many of their mistakes were missed recurrences.
+
+Of the 93 records marked as recurrences, logistic regression missed 24 and random forest missed 21. The difference went the other way for the 105 records with no recorded recurrence. Random forest raised three more false alarms, which explains the tie.
 
 [Open the Python notebook and saved results](./recurrence-prediction.ipynb)
 
-## Results on the course dataset
+## What the two error columns mean
+
+A false negative is a recorded recurrence that the model missed. A false positive is a record the model flagged as a recurrence when the label said otherwise. I included a simple baseline in the last row to show how often you’d be right if you always picked the more common label.
 
 | Model | Accuracy | False negatives | False positives |
 | --- | ---: | ---: | ---: |
@@ -16,17 +20,17 @@ Logistic regression and random forest each classified 151 of 198 records correct
 | Multilayer perceptron | 70.7% | 28 | 30 |
 | Always predict no recurrence | 53.0% | 93 | 0 |
 
-Of the four models, random forest had the highest sensitivity (77.4%) and logistic regression the highest specificity (78.1%). These are internal cross-validation results. The records do not share a single follow-up period, so the figures do not describe recurrence risk at a fixed time after treatment.
+Random forest had the highest sensitivity (77.4%) and logistic regression the highest specificity (78.1%). Each test fold held only 39 or 40 records. Getting one more prediction right could move a fold’s accuracy by about 2.5 percentage points. For random forest, accuracy ranged from 66.7% to 85.0% across the five folds.
+
+These figures come from cross-validation within the course dataset. The files give a recurrence label but no common follow-up period. These scores tell me how well the models classified the records, without saying how likely a recurrence is within any particular number of years.
 
 ![Sensitivity and specificity for the four classifiers](./model-comparison.png)
 
-## How I compared the models
+## Giving all four models the same test cases
 
-I used the version of the Wisconsin Prognostic Breast Cancer dataset supplied for the course. The 32 features included measurements of cell nuclei, tumour size and the number of positive axillary lymph nodes.
+In my first analysis I tested the neural network on a different split. I couldn’t tell how much of the difference in scores came from the models and how much came from the cases they happened to see. I rebuilt the PyTorch network in scikit-learn and used the same five stratified folds for all four models. Each record was held out once.
 
-In the exploratory analysis, the first two principal components explained 56.2% of the variance. The two highest ANOVA F-statistics were for `Worst Radius` (67.58) and `Worst Perimeter` (64.87). I kept all 32 original features for classification.
-
-In my first analysis, I used a different train/test split for the neural network. To make the comparison fair, I reimplemented the PyTorch network in scikit-learn and evaluated all four models on the same five stratified folds. Each record served as a test case once.
+The course version of the Wisconsin Prognostic Breast Cancer dataset had 32 features, including measurements of cell nuclei, tumour size and the number of positive axillary lymph nodes. I kept all 32 for classification. The PCA results and ANOVA rankings in the notebook were for exploring the data. The first two principal components captured 56.2% of the variance, and the highest F-statistics were for `Worst Radius` (67.58) and `Worst Perimeter` (64.87).
 
 - I tuned logistic regression, random forest and AdaBoost by three-fold cross-validation within each training fold. Wherever I standardised features, I calculated the mean and standard deviation on the relevant training partition only.
 - For the neural network, I kept the three hidden layers of 32, 16 and 4 units. I trained a new network for 50 epochs on each training fold.
@@ -40,7 +44,9 @@ python -m pip install -r requirements.txt
 jupyter lab recurrence-prediction.ipynb
 ```
 
-The original records are not included. For a demonstration with synthetic data, run the notebook without a `datasets/` directory. Creating even an empty directory tells the notebook to look for the original files (`dataset.csv`, `labels.csv` and `names.csv`). The synthetic run illustrates the analysis and will produce different scores.
+The notebook opens with saved results from the original records. I’ve left those records out of the repository. On a fresh checkout the notebook generates synthetic data, so you can run the code but the scores will change.
+
+The presence of a `datasets/` directory, even an empty one, switches off the demo. That mode expects the three original files without headers (`dataset.csv`, `labels.csv` and `names.csv`).
 
 ---
 
@@ -51,11 +57,15 @@ The original records are not included. For a demonstration with synthetic data, 
 
 *King’s College London 의공학 전공 프로젝트*
 
-로지스틱 회귀와 랜덤 포레스트는 환자 기록 198건 중 똑같이 151건을 맞혔습니다. 두 모델이 어떤 경우에 틀렸는지 나눠 봤습니다. 재발 93건 중 랜덤 포레스트는 72건, 로지스틱 회귀는 69건을 찾아냈습니다. 반면 비재발 105건 중 재발로 잘못 분류한 경우는 랜덤 포레스트가 3건 더 많았습니다.
+환자 기록 198건 중 로지스틱 회귀와 랜덤 포레스트가 맞힌 건수는 똑같이 151건이었습니다. 정확도만 보면 둘 다 76.3%입니다. 그렇다면 실제 재발을 놓친 건수도 같았을까요?
+
+재발로 표시된 93건 중 로지스틱 회귀는 24건, 랜덤 포레스트는 21건을 놓쳤습니다. 비재발 105건에서는 반대로 랜덤 포레스트가 3건을 더 잘못 분류했습니다. 한쪽에서 더 맞힌 만큼 다른 쪽에서 더 틀린 셈입니다.
 
 [Python 분석 코드와 저장된 실행 결과 보기](./recurrence-prediction.ipynb)
 
-### 수업에서 제공한 자료로 평가한 결과
+### 표에서 두 종류의 오류를 읽는 법
+
+재발을 놓치면 ‘위음성’, 비재발을 재발로 잘못 분류하면 ‘위양성’입니다. 비재발 기록이 조금 더 많아서 전부 비재발로 답해도 절반 넘게 맞힐 수 있습니다. 맨 아래 줄은 이 경우와 네 모델을 비교할 수 있도록 넣었습니다.
 
 | 모델 | 정확도 | 위음성(건) | 위양성(건) |
 | --- | ---: | ---: | ---: |
@@ -65,17 +75,17 @@ The original records are not included. For a demonstration with synthetic data, 
 | 다층 퍼셉트론 | 70.7% | 28 | 30 |
 | 모두 비재발로 예측한 경우 | 53.0% | 93 | 0 |
 
-네 모델 중 민감도는 랜덤 포레스트가 77.4%로, 특이도는 로지스틱 회귀가 78.1%로 가장 높았습니다. 표는 같은 자료 안에서 교차검증한 결과입니다. 환자별 추적 기간이 달라 치료 후 특정 시점까지의 재발 위험을 나타내는 수치로 해석하기는 어렵습니다.
+재발을 가장 잘 찾아낸 건 랜덤 포레스트(민감도 77.4%), 비재발을 가장 잘 구분한 건 로지스틱 회귀(특이도 78.1%)였습니다. 다만 한 번에 평가한 기록은 39~40건뿐입니다. 한 건만 달라져도 그 회차의 정확도가 약 2.5%포인트 움직입니다. 실제로 랜덤 포레스트의 정확도는 다섯 번의 평가에서 66.7%부터 85.0%까지 차이가 났습니다.
+
+수업에서 받은 자료 안에서만 교차검증했고, 파일에는 공통 추적 기간이 명시돼 있지 않습니다. 따라서 여기서 예측한 것은 기록상의 재발 여부입니다. 치료 후 몇 년 안에 재발할 위험이 어느 정도인지는 이 결과로 알 수 없습니다.
 
 ![네 모델의 민감도와 특이도 비교](./model-comparison.png)
 
-### 네 모델의 평가 조건을 맞춘 방법
+### 신경망을 다시 구현한 이유
 
-수업에서 제공한 Wisconsin Prognostic Breast Cancer 자료를 사용했습니다. 세포핵의 크기와 모양, 종양 크기, 전이가 확인된 액와 림프절 수 등 32개 변수가 담겨 있습니다.
+처음 분석했을 때는 신경망만 학습용과 평가용 기록을 다르게 나눴습니다. 그러면 점수 차이가 모델 때문인지, 평가에 쓰인 사례가 달라서인지 구분하기 어렵습니다. 그래서 PyTorch로 작성했던 신경망을 scikit-learn으로 다시 구현하고 네 모델을 같은 기록으로 평가했습니다. 재발 비율을 비슷하게 유지하며 자료를 다섯 묶음으로 나눠, 모든 기록을 한 번씩 평가에 썼습니다.
 
-자료의 특성을 살펴보니 첫 두 주성분이 전체 분산의 56.2%를 설명했습니다. 분산분석에서 F값이 가장 큰 두 변수는 `Worst Radius`(67.58)와 `Worst Perimeter`(64.87)였습니다. 실제 분류 모델에는 원래 변수 32개를 모두 사용했습니다.
-
-처음에는 신경망만 학습용과 평가용 자료를 다르게 나눴습니다. 모델별 성능을 같은 조건에서 비교하기 위해 PyTorch로 작성했던 신경망을 scikit-learn으로 다시 구현했습니다. 재발과 비재발의 비율을 유지한 채 자료를 다섯 묶음으로 나누고, 네 모델 모두 같은 순서로 각 묶음을 한 번씩 평가에 사용했습니다.
+수업에서 제공한 Wisconsin Prognostic Breast Cancer 자료에는 세포핵의 크기와 모양, 종양 크기, 전이가 확인된 액와 림프절 수 등 32개 변수가 들어 있습니다. 분류에는 32개를 모두 썼습니다. 노트북 앞부분의 주성분 분석과 분산분석은 자료의 특성을 살펴보기 위한 단계입니다. 처음 두 주성분이 전체 분산의 56.2%를 설명했고, F값이 가장 큰 변수는 `Worst Radius`(67.58)와 `Worst Perimeter`(64.87)였습니다.
 
 - 로지스틱 회귀, 랜덤 포레스트, AdaBoost는 각 회차의 학습 자료 안에서 다시 3겹 교차검증을 거쳐 세부 설정을 정했습니다. 변수를 표준화할 때도 해당 단계의 학습 자료에서만 평균과 표준편차를 구했습니다.
 - 신경망은 기존처럼 은닉층 세 개에 뉴런을 각각 32개, 16개, 4개씩 배치했습니다. 평가 묶음이 바뀔 때마다 모델을 새로 초기화해 학습 자료 전체를 50회씩 반복 학습했습니다.
@@ -89,6 +99,8 @@ python -m pip install -r requirements.txt
 jupyter lab recurrence-prediction.ipynb
 ```
 
-원자료는 저장소에 포함하지 않았습니다. 합성 데이터로 실행하려면 `datasets/` 폴더를 만들지 마세요. 빈 폴더라도 있으면 노트북이 원본 파일 세 개(`dataset.csv`, `labels.csv`, `names.csv`)를 찾습니다. 합성 데이터로는 분석 과정을 확인할 수 있으며, 실행 결과는 위 표와 달라집니다.
+노트북을 열면 원자료로 분석했을 때 저장해 둔 결과가 보입니다. 저장소에는 원자료가 없어서 그대로 실행하면 코드가 합성 데이터를 만듭니다. 같은 분석 과정을 따라갈 수 있지만 점수는 위 표와 달라집니다.
+
+`datasets/` 폴더가 있으면 비어 있어도 원자료를 읽는 방식으로 바뀝니다. 이때는 열 제목이 없는 원본 파일 세 개(`dataset.csv`, `labels.csv`, `names.csv`)가 필요합니다.
 
 </details>
