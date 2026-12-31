@@ -79,11 +79,6 @@ footer .shell{padding:22px 0;justify-content:space-between;gap:14px}
 .modules {columns:2;column-gap:2rem;margin:.2rem 0 .55rem;padding:0;list-style:none;font-size:.9rem;line-height:1.5}
 .modules li {padding:.16rem 0 .16rem .85rem;position:relative;break-inside:avoid}
 .modules li::before {content:"";position:absolute;left:0;top:.74rem;border-radius:50%;width:4px;height:4px;background:var(--teal)}
-.more-modules {border-top:1px solid var(--rule)}
-.more-modules:last-of-type {border-bottom:1px solid var(--rule)}
-.more-modules summary {cursor:pointer;color:var(--teal);font-size:.92rem;font-weight:600;padding:.54rem 0}
-.more-modules .year {float:right;font-size:.85rem;font-weight:400;color:var(--muted);font-variant-numeric:tabular-nums}
-.more-modules[open] summary {padding-bottom:.18rem}
 @media(max-width:650px){.modules{columns:1}}
 </style>
 </head>
@@ -123,19 +118,8 @@ footer .shell{padding:22px 0;justify-content:space-between;gap:14px}
       <div class="education"><h3>King’s College London</h3><time datetime="2026">2023–2026</time></div>
       <p><span lang="en">BEng (Hons) Biomedical Engineering</span><span lang="ko">의공학 학사 (BEng Hons)</span></p>
       <div class="award">Upper Second Class Honours (2:1)</div>
-      <h4><span lang="en">Modules by year</span><span lang="ko">학년별 이수 과목</span></h4>
-      <details class="more-modules" open>
-        <summary><span lang="en">Year 3 &nbsp;·&nbsp; 7 modules</span><span lang="ko">3학년 &nbsp;·&nbsp; 7과목</span><span class="year">2025/26</span></summary>
-        <ul class="modules"><li>Medical Imaging</li><li>Modelling Flow and Transport</li><li>Machine Learning for Biomedical Applications</li><li>Human Movement: Mechanics and Rehabilitation Technology</li><li>BEng Research Project</li><li>Mechatronics</li><li>3D Clinical Anatomy</li></ul>
-      </details>
-      <details class="more-modules">
-        <summary><span lang="en">Year 2 &nbsp;·&nbsp; 8 modules</span><span lang="ko">2학년 &nbsp;·&nbsp; 8과목</span><span class="year">2024/25</span></summary>
-        <ul class="modules"><li>Synthetic Anatomy</li><li>Electromagnetism</li><li>Signals and Systems</li><li>Object-Oriented Programming</li><li>Signal and Image Processing</li><li>Computational Methods</li><li>Computational Applied Biomathematics</li><li>Biomedical Engineering Professional Issues</li></ul>
-      </details>
-      <details class="more-modules">
-        <summary><span lang="en">Year 1 &nbsp;·&nbsp; 8 modules</span><span lang="ko">1학년 &nbsp;·&nbsp; 8과목</span><span class="year">2023/24</span></summary>
-        <ul class="modules"><li>First Year Joint Honours Laboratory Physics</li><li>Introduction to Human Anatomy and Physiology</li><li>Introduction to Electrical and Electronic Engineering</li><li>Computer Programming</li><li>Physics for Biomedical Engineering</li><li>Mathematics for Biomedical Engineering</li><li>Mechanics for Biomedical Engineering</li><li>Computational Statistics</li></ul>
-      </details>
+      <h4><span lang="en">Selected modules</span><span lang="ko">주요 이수 과목</span></h4>
+      <ul class="modules"><li>Mechatronics</li><li>Medical Imaging</li><li>3D Clinical Anatomy</li><li>Machine Learning for Biomedical Applications</li><li>Signals and Systems</li><li>Signal and Image Processing</li><li>Modelling Flow and Transport</li><li>Human Movement: Mechanics and Rehabilitation Technology</li></ul>
     </section>
     <section id="research">
       <h2><span lang="en">Research</span><span lang="ko">졸업연구</span></h2>
@@ -145,7 +129,7 @@ footer .shell{padding:22px 0;justify-content:space-between;gap:14px}
     <h3><a href="https://github.com/annie16078/annie16078/tree/main/dissertation"><span lang="en">Modelling radioligand uptake for targeted alpha therapy</span><span lang="ko">표적 알파 치료 연구를 위한 방사성 리간드 흡수 모델링</span></a></h3>
     <p><span lang="en">Developed kinetic models in MATLAB SimBiology to characterise radioligand uptake in two neuroendocrine tumour cell lines (BON1+SSTR2 and AR42J). Fitted the models to uptake data from 0.25 to 4 hours to estimate binding parameters for each cell line.</span><span lang="ko">두 세포주의 실험 데이터를 바탕으로 MATLAB SimBiology에서 방사성 리간드의 분포를 모델링했습니다.</span></p>
     <p style="margin-top:.6em"><span lang="en">Estimated that the cell membrane accounted for 12.8% of time-integrated activity in BON1+SSTR2 and 44.1% in AR42J.</span><span lang="ko">전체 누적 방사능 중 세포막의 비중은 BON1+SSTR2에서 12.8%, AR42J에서 44.1%로 추정했습니다.</span></p>
-    <div class="tags">MATLAB · SimBiology · <span lang="en">Kinetic modelling · Parameter estimation · Least-squares fitting</span><span lang="ko">동역학 모델링 · 매개변수 추정 · 최소제곱법</span></div>
+    <div class="tags">MATLAB · SimBiology · <span lang="en">Kinetic modelling · Parameter estimation</span><span lang="ko">동역학 모델링 · 매개변수 추정</span></div>
     <div class="resources">
       <a href="https://github.com/annie16078/annie16078/tree/main/dissertation"><span lang="en">Research notes</span><span lang="ko">연구 내용</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
       <a href="https://github.com/annie16078/annie16078/blob/main/dissertation/Dissertation.pdf"><span lang="en">Dissertation (PDF)</span><span lang="ko">졸업논문 원문 (PDF)</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
