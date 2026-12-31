@@ -22,8 +22,7 @@ a:hover, a:focus-visible {text-decoration:underline}
 h1,h2,h3,p {margin:0}
 h1,h2,h3,strong, .brand {color:var(--ink); line-height:1.3}
 h1,h2,h3,.brand {letter-spacing:-.028em}
-h1 {font-size:clamp(1.95rem,3.8vw,2.6rem); font-weight:700; margin:0 0 20px}
-h2 {font-size:1.46rem; padding-bottom:11px;border-bottom:1px solid var(--rule);margin:0 0 24px}
+h1,h2 {font-weight:700;font-size:1.46rem; padding-bottom:11px;border-bottom:1px solid var(--rule);margin:0 0 24px}
 h3 {font-size:1.16rem;margin:.3rem 0 .65rem; letter-spacing:-.016em}
 h3 a {color:inherit}
 .shell {width:min(var(--width),89%);margin:auto}
@@ -46,7 +45,7 @@ aside p {font-size:.95rem;color:var(--muted);margin:4px 0 19px}
 .meta {gap:10px;font-size:.9rem;margin:10px 0}
 .icon {width:1.12em;height:1.12em;flex-shrink:0;vertical-align:-.16em}
 .meta .icon {color:var(--muted)}
-#about p {font-size:1.07rem;max-width:72ch;line-height:1.78}
+#about p {max-width:72ch}
 #about p+p {margin-top:13px}
 section+section {margin-top:46px}
 .label {font-size:.78rem;line-height:1.53;letter-spacing:.075em;text-transform:uppercase;color:var(--teal);font-weight:650}
@@ -66,9 +65,9 @@ article + article {border-top:1px solid var(--rule); margin-top:26px;padding-top
 .education h3 {margin:0 0 5px}
 .education time {color:var(--muted)}
 footer {background:#f8fafa;border-top:1px solid var(--rule);font-size:.86rem;color:var(--muted)}
-footer .shell{padding:22px 0;justify-content:space-between;gap:14px}
+footer .shell{padding:18px 0;justify-content:flex-end}
 @media(max-width:980px){.shell{width:92%}.layout{gap:5%;grid-template-columns:24% minmax(0,1fr)}.meta{font-size:.84rem;gap:6px}header .shell{gap:6%}.project{grid-template-columns:1fr 24%;gap:15px}.initials{width:134px}.art{aspect-ratio:1}.research{padding:21px}}
-@media(max-width:800px){.shell{width:89%}header .shell{height:auto;display:grid;grid-template-columns:1fr auto;gap:8px;padding:11px 0 14px}nav{grid-column:1/-1;grid-row:2;justify-content:space-between;gap:8px;font-size:.9rem}nav a[aria-current]::after{bottom:-6px}html{scroll-padding-top:119px}.layout{display:block;padding:29px 0 54px}aside{position:static;display:grid;grid-template-columns:110px 1fr;gap:19px;align-items:center;margin-bottom:27px;border-bottom:1px solid var(--rule);padding-bottom:25px}.initials{width:100%;max-width:100%;margin:0}aside strong{font-size:1.25rem}aside p{margin:0 0 6px}.meta{margin:4px 0}.meta.degree{display:none}#about p{font-size:1rem}h1{font-size:1.85rem;margin:0 0 12px}section+section{margin-top:33px}h2{margin-bottom:18px;font-size:1.32rem}.art{aspect-ratio:4/3}.project{grid-template-columns:1fr 28%}}
+@media(max-width:800px){.shell{width:89%}header .shell{height:auto;display:grid;grid-template-columns:1fr auto;gap:8px;padding:11px 0 14px}nav{grid-column:1/-1;grid-row:2;justify-content:space-between;gap:8px;font-size:.9rem}nav a[aria-current]::after{bottom:-6px}html{scroll-padding-top:119px}.layout{display:block;padding:29px 0 54px}aside{position:static;display:grid;grid-template-columns:110px 1fr;gap:19px;align-items:center;margin-bottom:27px;border-bottom:1px solid var(--rule);padding-bottom:25px}.initials{width:100%;max-width:100%;margin:0}aside strong{font-size:1.25rem}aside p{margin:0 0 6px}.meta{margin:4px 0}.meta.degree{display:none}section+section{margin-top:33px}h1,h2{margin-bottom:18px;font-size:1.32rem}.art{aspect-ratio:4/3}.project{grid-template-columns:1fr 28%}}
 @media(max-width:560px){body{font-size:.96rem}.shell{width:90%}.brand{font-size:1.05rem}nav{font-size:.84rem}.layout{padding-top:22px}aside{grid-template-columns:26% 1fr;gap:15px;margin-bottom:20px;padding-bottom:18px}aside strong{font-size:1.12rem}aside p{font-size:.87rem}.meta{font-size:.81rem;margin:1px 0}.research{padding:17px}.research h3{font-size:1.16rem}.project{grid-template-columns:1fr;gap:15px}.art{aspect-ratio:auto;width:100%;height:175px;margin:0}.art img.wide{padding:0}.resources{gap:6px 16px;font-size:.85rem}h3{font-size:1.11rem}.education{gap:0}footer .shell{font-size:.77rem}nav a{white-space:nowrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{header,footer,.resources{display:none}aside{position:static}.layout{display:block;padding:0}.initials{float:right;width:80px}article{break-inside:avoid}section{margin-top:20px}}
@@ -116,7 +115,7 @@ footer .shell{padding:22px 0;justify-content:space-between;gap:14px}
     <section id="education">
       <h2><span lang="en">Education</span><span lang="ko">학력</span></h2>
       <div class="education"><h3>King’s College London</h3><time datetime="2026">2023–2026</time></div>
-      <p><span lang="en">BEng (Hons) Biomedical Engineering</span><span lang="ko">의공학 학사 (BEng Hons)</span></p>
+      <p><span lang="en">BEng (Hons) Biomedical Engineering</span><span lang="ko">Biomedical Engineering</span></p>
       <div class="award">Upper Second Class Honours (2:1)</div>
       <h4><span lang="en">Selected modules</span><span lang="ko">주요 이수 과목</span></h4>
       <ul class="modules"><li>Mechatronics</li><li>Medical Imaging</li><li>3D Clinical Anatomy</li><li>Machine Learning for Biomedical Applications</li><li>Signals and Systems</li><li>Signal and Image Processing</li><li>Modelling Flow and Transport</li><li>Human Movement: Mechanics and Rehabilitation Technology</li></ul>
@@ -195,7 +194,7 @@ footer .shell{padding:22px 0;justify-content:space-between;gap:14px}
     </section>
   </main>
 </div>
-<footer><div class="shell"><a href="https://github.com/annie16078/annie16078"><span lang="en">Project files on GitHub</span><span lang="ko">GitHub 프로젝트 파일</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="#top"><span lang="en">Back to top</span><span lang="ko">맨 위로</span> ↑</a></div></footer>
+<footer><div class="shell"><a href="#top"><span lang="en">Back to top</span><span lang="ko">맨 위로</span> ↑</a></div></footer>
 <script>
 const languages = document.querySelectorAll('[data-lang]');
 function setLanguage(lang) {
