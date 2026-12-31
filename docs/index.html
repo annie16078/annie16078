@@ -72,6 +72,18 @@ footer .shell{padding:22px 0;justify-content:space-between;gap:14px}
 @media(max-width:560px){body{font-size:.96rem}.shell{width:90%}.brand{font-size:1.05rem}nav{font-size:.84rem}.layout{padding-top:22px}aside{grid-template-columns:26% 1fr;gap:15px;margin-bottom:20px;padding-bottom:18px}aside strong{font-size:1.12rem}aside p{font-size:.87rem}.meta{font-size:.81rem;margin:1px 0}.research{padding:17px}.research h3{font-size:1.16rem}.project{grid-template-columns:1fr;gap:15px}.art{aspect-ratio:auto;width:100%;height:175px;margin:0}.art img.wide{padding:0}.resources{gap:6px 16px;font-size:.85rem}h3{font-size:1.11rem}.education{gap:0}footer .shell{font-size:.77rem}nav a{white-space:nowrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{header,footer,.resources{display:none}aside{position:static}.layout{display:block;padding:0}.initials{float:right;width:80px}article{break-inside:avoid}section{margin-top:20px}}
+
+.education+ p {margin:0}
+.award {display:flex;flex-wrap:wrap;gap:.15rem 1.4rem;color:var(--body);margin:.2rem 0 .75rem}
+.score {color:var(--muted)}
+.score strong {color:var(--ink);font-variant-numeric:tabular-nums}
+#education h4 {font-size:.92rem;margin:.9rem 0 .25rem;color:var(--ink)}
+.modules {columns:2;column-gap:2rem;margin:.2rem 0 .55rem;padding:0;list-style:none;font-size:.9rem;line-height:1.5}
+.modules li {padding:.16rem 0 .16rem .85rem;position:relative;break-inside:avoid}
+.modules li::before {content:"";position:absolute;left:0;top:.74rem;border-radius:50%;width:4px;height:4px;background:var(--teal)}
+.more-modules {border-top:1px solid var(--rule);margin-top:.75rem;padding-top:.55rem}
+.more-modules summary {cursor:pointer;color:var(--teal);font-size:.88rem;font-weight:600;width:fit-content}
+@media(max-width:650px){.modules{columns:1}.score{width:100%}}
 </style>
 </head>
 <body id="top">
@@ -79,9 +91,9 @@ footer .shell{padding:22px 0;justify-content:space-between;gap:14px}
   <div class="shell">
     <a class="brand" href="#top">Minyoung Cha</a>
     <nav aria-label="Portfolio"><a href="#about"><span lang="en">About</span><span lang="ko">소개</span></a>
+      <a href="#education"><span lang="en">Education</span><span lang="ko">학력</span></a>
       <a href="#research"><span lang="en">Research</span><span lang="ko">졸업연구</span></a>
-      <a href="#projects"><span lang="en">Portfolio</span><span lang="ko">프로젝트</span></a>
-      <a href="#education"><span lang="en">Education</span><span lang="ko">학력</span></a></nav>
+      <a href="#projects"><span lang="en">Portfolio</span><span lang="ko">프로젝트</span></a></nav>
     <div class="langpick" role="group" aria-label="Language / 언어">
       <button type="button" data-lang="en" aria-pressed="true">EN</button><span aria-hidden="true">/</span>
       <button type="button" data-lang="ko" aria-pressed="false">한국어</button>
@@ -102,17 +114,32 @@ footer .shell{padding:22px 0;justify-content:space-between;gap:14px}
   <main>
     <section id="about">
       <h1><span lang="en">About me</span><span lang="ko">소개</span></h1>
-      <p><span lang="en">I studied Biomedical Engineering at King’s College London. I’m interested in sensor measurements and mathematical modelling, especially how the choices we make when collecting and analysing data shape our conclusions.</span><span lang="ko">King’s College London에서 의공학을 전공했습니다. 센서로 데이터를 수집하고 실험 결과를 수학적 모델로 설명하는 일에 관심이 있습니다. 특히 측정 방법이나 모델의 가정에 따라 결과가 어떻게 달라지는지 살펴보는 걸 좋아합니다.</span></p>
-      <p><span lang="en">When I revisited the code for our Arduino monitor, I found that restarting the device reset the clock. In my dissertation, I changed the way I modelled measurement error after seeing how strongly a few large readings influenced the fit.</span><span lang="ko">Arduino 장치의 코드를 다시 살펴보다가 재부팅할 때마다 시계가 초기화되는 문제를 발견했습니다. 졸업연구에서는 일부 큰 측정값에 추정 결과가 치우쳐 측정 오차를 반영하는 방식을 바꿨습니다.</span></p>
+      <p><span lang="en">I studied biomedical engineering at King’s College London. One paper I presented there has stayed with me. When someone recovering from a stroke imagined opening their hand, a robotic exoskeleton responded to the pattern of brain activity and helped their fingers move.</span><span lang="ko">King’s College London에서 의공학을 전공했습니다. 학부 때 읽고 발표한 논문 중에 뇌졸중 환자의 손 재활을 다룬 연구가 특히 기억에 남습니다. 환자가 손을 펴는 모습을 상상하면 그때 나타나는 뇌파를 감지해 로봇 외골격이 손가락을 펴도록 돕는 방식입니다.</span></p>
+      <p><span lang="en">That paper drew me to medical devices that respond to signals from the body. I’ve since enjoyed writing code that turns sensor readings into actions, like switching on a fan or a warning light. For my dissertation I used experimental measurements to model how a radioligand moves inside a cell.</span><span lang="ko">그 연구를 계기로 생체신호에 반응하는 의료기기에 관심을 갖게 됐습니다. 직접 장치를 만들 때는 센서값을 읽어 팬과 경고등을 제어하는 코드에 흥미를 느꼈습니다. 졸업연구에서는 실험값을 바탕으로 세포 안에서 약물이 어떻게 이동하는지 모델로 설명하는 과정이 재미있었습니다.</span></p>
+    </section>
+    <section id="education">
+      <h2><span lang="en">Education</span><span lang="ko">학력</span></h2>
+      <div class="education"><h3>King’s College London</h3><time datetime="2026">2023–2026</time></div>
+      <p><span lang="en">BEng (Hons) Biomedical Engineering</span><span lang="ko">의공학 학사 (BEng Hons)</span></p>
+      <div class="award">Upper Second Class Honours (2:1)<span class="score"><span lang="en">Final overall score</span><span lang="ko">최종 성적</span> <strong>63.13/100</strong></span></div>
+      <h4><span lang="en">Selected modules</span><span lang="ko">주요 이수 과목</span></h4>
+      <ul class="modules"><li>Mechatronics</li><li>Medical Imaging</li><li>3D Clinical Anatomy</li><li>Machine Learning for Biomedical Applications</li><li>Signals and Systems</li><li>Signal and Image Processing</li><li>Modelling Flow and Transport</li><li>Human Movement: Mechanics and Rehabilitation Technology</li></ul>
+      <details class="more-modules">
+        <summary><span lang="en">15 additional modules by year</span><span lang="ko">그 외 이수 과목 15개 학년별로 보기</span></summary>
+        <h4><span lang="en">Year 1</span><span lang="ko">1학년</span> · 2023/24</h4><ul class="modules"><li>First Year Joint Honours Laboratory Physics</li><li>Introduction to Human Anatomy and Physiology</li><li>Introduction to Electrical and Electronic Engineering</li><li>Computer Programming</li><li>Physics for Biomedical Engineering</li><li>Mathematics for Biomedical Engineering</li><li>Mechanics for Biomedical Engineering</li><li>Computational Statistics</li></ul>
+        <h4><span lang="en">Year 2</span><span lang="ko">2학년</span> · 2024/25</h4><ul class="modules"><li>Synthetic Anatomy</li><li>Electromagnetism</li><li>Object-Oriented Programming</li><li>Computational Methods</li><li>Computational Applied Biomathematics</li><li>Biomedical Engineering Professional Issues</li></ul>
+        <h4><span lang="en">Year 3</span><span lang="ko">3학년</span> · 2025/26</h4><ul class="modules"><li>BEng Research Project</li></ul>
+      </details>
     </section>
     <section id="research">
       <h2><span lang="en">Research</span><span lang="ko">졸업연구</span></h2>
       <article class="research">
   <div>
-    <div class="label"><span lang="en">BEng dissertation · April 2026</span><span lang="ko">학부 졸업연구 · 2026년 4월</span></div>
+    <div class="label"><time datetime="2026-04">2026.04</time></div>
     <h3><a href="https://github.com/annie16078/annie16078/tree/main/dissertation"><span lang="en">Modelling radioligand uptake for targeted alpha therapy</span><span lang="ko">표적 알파 치료 연구를 위한 방사성 리간드 흡수 모델링</span></a></h3>
-    <p><span lang="en">Where does ²⁰³Pb-labelled VMT-α-NET accumulate after binding to a cell? I fitted kinetic models to data from two cell lines in MATLAB SimBiology and compared the activity at the cell membrane, in the cytoplasm and in the nucleus over time.</span><span lang="ko">²⁰³Pb로 표지한 VMT-α-NET이 세포에 결합한 뒤 어디에 주로 머무르는지 알아봤습니다. 두 세포주의 실험 자료에 MATLAB SimBiology로 만든 동역학 모델을 맞추고 세포막, 세포질, 핵의 방사능이 시간에 따라 어떻게 변하는지 비교했습니다.</span></p>
-    <p style="margin-top:.6em"><span lang="en">In both cell lines, the cytoplasm accounted for the largest share of time-integrated activity. The model estimated that the membrane accounted for 12.8% in BON1+SSTR2 and 44.1% in AR42J.</span><span lang="ko">모델로 추정한 누적 방사능은 두 세포주 모두 세포질에서 가장 높았습니다. 전체에서 세포막이 차지하는 비율은 BON1+SSTR2에서 12.8%, AR42J에서 44.1%였습니다.</span></p>
+    <p><span lang="en">Developed kinetic models in MATLAB SimBiology to characterise radioligand uptake in two neuroendocrine tumour cell lines (BON1+SSTR2 and AR42J). Fitted the models to uptake data from 0.25 to 4 hours to estimate binding parameters for each cell line.</span><span lang="ko">두 세포주의 실험 데이터를 바탕으로 MATLAB SimBiology에서 방사성 리간드의 분포를 모델링했습니다.</span></p>
+    <p style="margin-top:.6em"><span lang="en">Estimated that the cell membrane accounted for 12.8% of time-integrated activity in BON1+SSTR2 and 44.1% in AR42J.</span><span lang="ko">전체 누적 방사능 중 세포막의 비중은 BON1+SSTR2에서 12.8%, AR42J에서 44.1%로 추정했습니다.</span></p>
+    <div class="tags">MATLAB · SimBiology · <span lang="en">Kinetic modelling · Parameter estimation · Least-squares fitting</span><span lang="ko">동역학 모델링 · 매개변수 추정 · 최소제곱법</span></div>
     <div class="resources">
       <a href="https://github.com/annie16078/annie16078/tree/main/dissertation"><span lang="en">Research notes</span><span lang="ko">연구 내용</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
       <a href="https://github.com/annie16078/annie16078/blob/main/dissertation/Dissertation.pdf"><span lang="en">Dissertation (PDF)</span><span lang="ko">졸업논문 원문 (PDF)</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
@@ -125,10 +152,10 @@ footer .shell{padding:22px 0;justify-content:space-between;gap:14px}
       <h2><span lang="en">Selected projects</span><span lang="ko">주요 프로젝트</span></h2>
       <article class="project">
   <div>
-    <div class="label"><span lang="en">Instrumentation</span><span lang="ko">센서 계측</span></div>
+    <div class="label"><span lang="en">Sensors and control</span><span lang="ko">센서 기반 장치 제어</span></div>
     <h3><a href="https://github.com/annie16078/annie16078/tree/main/arduino-environment-monitor"><span lang="en">Indoor environment monitor</span><span lang="ko">실내 환경 모니터링 장치</span></a></h3>
-    <p><span lang="en">I worked on the hardware and control code in a team of four. Our monitor logs temperature, humidity, light and gas sensor readings to an SD card every five minutes. I checked the revised clock and logging code with simulated inputs and have yet to retest it on the board.</span><span lang="ko">네 명이 함께 만든 실내 환경 모니터에서 하드웨어 구성과 제어 코드를 맡았습니다. 온습도와 광저항, 가스 센서의 출력값을 5분마다 SD 카드에 저장합니다. 시계와 기록 기능을 고친 뒤 가상 입력으로 동작을 확인했으며, 실제 보드에서는 아직 재시험하지 않았습니다.</span></p>
-    <div class="tags">Arduino Mega · C++</div>
+    <p><span lang="en">Connected the sensors to an Arduino Mega and wrote C++ code to log readings, trigger alerts and switch on a fan in response to the gas sensor.</span><span lang="ko">실내 환경을 한 화면에 표시하고 가스 센서값에 따라 자동으로 환기하는 장치를 팀원들과 제작했습니다. Arduino Mega에 온습도 센서와 광저항, 가스 센서를 연결하고 C++로 측정값 기록과 팬 제어를 구현했습니다.</span></p>
+    <div class="tags">Arduino Mega 2560 · C++ · Fritzing</div>
     <div class="resources">
       <a href="https://github.com/annie16078/annie16078/tree/main/arduino-environment-monitor"><span lang="en">View project</span><span lang="ko">프로젝트 보기</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
       <a href="https://github.com/annie16078/annie16078/blob/main/arduino-environment-monitor/MECH_Project.ino"><span lang="en">Arduino sketch</span><span lang="ko">제어 코드</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
@@ -140,8 +167,8 @@ footer .shell{padding:22px 0;justify-content:space-between;gap:14px}
   <div>
     <div class="label"><span lang="en">Medical imaging</span><span lang="ko">의료영상</span></div>
     <h3><a href="https://github.com/annie16078/annie16078/tree/main/3d-shoulder-fracture-visualisation"><span lang="en">BoneVoyage · A 3D view of a shoulder fracture</span><span lang="ko">BoneVoyage · 어깨 골절 3D 시각화</span></a></h3>
-    <p><span lang="en">Our team built a prototype from one patient’s CT scan of a fractured proximal humerus. I implemented the zoom, rotation and movement controls in Unity so users could inspect the fracture surfaces from different angles.</span><span lang="ko">근위 상완골 골절 환자 한 명의 CT 영상으로 팀원들과 3D 시제품을 만들었습니다. 저는 골절면을 여러 각도에서 살펴볼 수 있도록 Unity에서 확대·축소, 회전, 이동 기능을 구현했습니다.</span></p>
-    <div class="tags">Unity · CT</div>
+    <p><span lang="en">Built controls in Unity to move and rotate individual bone fragments from a CT scan and zoom in on otherwise hidden fracture surfaces.</span><span lang="ko">수술 전 골절 부위를 입체적으로 살펴볼 수 있도록 팀원들과 CT 영상 기반의 3D 뷰어를 개발했습니다. Unity로 개별 골편의 이동, 회전, 확대 기능을 구현해 다른 골편에 가려진 골절면까지 볼 수 있게 했습니다.</span></p>
+    <div class="tags">Unity · 3D Slicer · Blender · CT</div>
     <div class="resources">
       <a href="https://github.com/annie16078/annie16078/tree/main/3d-shoulder-fracture-visualisation"><span lang="en">View project</span><span lang="ko">프로젝트 보기</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
       <a href="https://github.com/annie16078/annie16078/blob/main/3d-shoulder-fracture-visualisation/BoneVoyage-Poster.pdf"><span lang="en">Poster (PDF)</span><span lang="ko">포스터 (PDF)</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
@@ -153,8 +180,8 @@ footer .shell{padding:22px 0;justify-content:space-between;gap:14px}
   <div>
     <div class="label"><span lang="en">Data analysis</span><span lang="ko">데이터 분석</span></div>
     <h3><a href="https://github.com/annie16078/annie16078/tree/main/breast-cancer-recurrence-prediction"><span lang="en">Comparing models for breast cancer recurrence</span><span lang="ko">유방암 재발 예측 모델 비교</span></a></h3>
-    <p><span lang="en">I compared four classifiers using the same five-fold split of 198 patient records. Logistic regression and random forest both reached 76.3% accuracy. The random forest caught three more recurrences and also raised three more false alarms.</span><span lang="ko">환자 기록 198건을 다섯 묶음으로 나눠 네 가지 모델을 같은 조건에서 교차검증했습니다. 로지스틱 회귀와 랜덤 포레스트의 정확도는 76.3%로 같았습니다. 랜덤 포레스트는 재발을 3건 더 찾아냈지만, 비재발을 재발로 잘못 판단한 경우도 3건 더 많았습니다.</span></p>
-    <div class="tags">Python · scikit-learn</div>
+    <p><span lang="en">Compared four classifiers on 198 records in Python. At 76.3% accuracy, random forest missed 21 recurrences and logistic regression missed 24 in five-fold cross-validation.</span><span lang="ko">환자 기록 198건을 대상으로 Python에서 네 가지 분류 모델을 5겹 교차검증으로 비교했습니다. 정확도가 76.3%로 같았던 랜덤 포레스트와 로지스틱 회귀가 놓친 재발 건수는 각각 21건과 24건이었습니다.</span></p>
+    <div class="tags">Python · scikit-learn · NumPy</div>
     <div class="resources">
       <a href="https://github.com/annie16078/annie16078/tree/main/breast-cancer-recurrence-prediction"><span lang="en">View project</span><span lang="ko">프로젝트 보기</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
       <a href="https://github.com/annie16078/annie16078/blob/main/breast-cancer-recurrence-prediction/recurrence-prediction.ipynb"><span lang="en">Notebook</span><span lang="ko">분석 노트북</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
@@ -166,8 +193,8 @@ footer .shell{padding:22px 0;justify-content:space-between;gap:14px}
   <div>
     <div class="label"><span lang="en">Anatomical design</span><span lang="ko">해부 모형 설계</span></div>
     <h3><a href="https://github.com/annie16078/annie16078/tree/main/human-gill-3d-printing"><span lang="en">Human Gill · A 3D-printed model of underwater breathing</span><span lang="ko">Human Gill · 수중 호흡을 가정한 3D 프린팅 해부 모형</span></a></h3>
-    <p><span lang="en">For an anatomy exhibition, our team imagined how humans might extract oxygen from water and still use their lungs on land. I proposed a water channel alongside the pulmonary vessels. We painted each route a different colour so visitors could follow the tubes where they crossed.</span><span lang="ko">육지에서는 폐로 숨을 쉬고 물속에서는 물에 녹아 있는 산소를 흡수하는 인체를 상상해 전시 모형을 만들었습니다. 저는 폐혈관 옆에 물이 흐르는 관을 따로 두자고 제안했습니다. 관이 겹치는 곳에서도 관람객이 물길을 따라갈 수 있도록 팀에서 경로별로 색을 구분했습니다.</span></p>
-    <div class="tags"><span lang="en">3D printing</span><span lang="ko">3D 프린팅</span></div>
+    <p><span lang="en">Designed water channels and gill openings in SolidWorks and Tinkercad for a 3D-printed anatomy exhibit exploring how humans might breathe underwater.</span><span lang="ko">폐혈관 옆으로 물이 흐르는 관과 늑골 사이의 배출구를 SolidWorks와 Tinkercad로 설계했습니다. 팀원들과 흉곽과 폐 모형을 3D 프린팅하고 물의 이동 경로를 색으로 구분해 전시했습니다.</span></p>
+    <div class="tags"><span lang="en">SolidWorks · Tinkercad · 3D printing</span><span lang="ko">SolidWorks · Tinkercad · 3D 프린팅</span></div>
     <div class="resources">
       <a href="https://github.com/annie16078/annie16078/tree/main/human-gill-3d-printing"><span lang="en">View project</span><span lang="ko">프로젝트 보기</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
       <a href="https://github.com/annie16078/annie16078/blob/main/human-gill-3d-printing/printed-anatomical-models.jpg"><span lang="en">Model photograph</span><span lang="ko">모형 사진</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
@@ -175,10 +202,6 @@ footer .shell{padding:22px 0;justify-content:space-between;gap:14px}
   </div>
   <a class="art" href="https://github.com/annie16078/annie16078/blob/main/human-gill-3d-printing/printed-anatomical-models.jpg"><img src="https://raw.githubusercontent.com/annie16078/annie16078/main/human-gill-3d-printing/printed-anatomical-models.jpg" width="2048" height="1536" alt="3D-printed rib cage and lung models" data-label-en="3D-printed rib cage and lung models" data-label-ko="3D 프린팅으로 제작한 흉곽과 폐 모형"></a>
 </article>
-    </section>
-    <section id="education">
-      <h2><span lang="en">Education</span><span lang="ko">학력</span></h2>
-      <div class="education"><div><h3>King’s College London</h3><span lang="en">BEng Biomedical Engineering</span><span lang="ko">의공학 학사 (BEng)</span></div><time datetime="2026">2026</time></div>
     </section>
   </main>
 </div>
