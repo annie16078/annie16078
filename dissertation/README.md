@@ -2,7 +2,7 @@
 
 *BEng dissertation, King’s College London · 2026.04*
 
-**Tools and methods**　MATLAB · SimBiology · Kinetic modelling · Parameter estimation · Least-squares fitting
+**Tools and methods**　MATLAB · SimBiology · Kinetic modelling · Parameter estimation
 
 [Read the dissertation (PDF)](./Dissertation.pdf)
 
@@ -36,7 +36,7 @@ To get those percentages, I took the area under each modelled activity curve and
 
 *King’s College London 의공학 학사 졸업연구 · 2026.04*
 
-**사용 도구와 분석 방법**　MATLAB · SimBiology · 동역학 모델링 · 매개변수 추정 · 최소제곱법
+**사용 도구와 분석 방법**　MATLAB · SimBiology · 동역학 모델링 · 매개변수 추정
 
 [졸업논문 원문 보기 (PDF)](./Dissertation.pdf)
 
