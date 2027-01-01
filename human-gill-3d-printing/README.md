@@ -12,15 +12,15 @@ If humans could breathe underwater, where would the gills go? We wanted to leave
 
 ## Choosing a site for the gills
 
-Our two options were the sides of the neck and the spaces between the ribs. I proposed running a separate channel for water alongside the pulmonary vessels. That gave us a place for gas exchange close to the blood supply and room for several outlets on either side of the chest.
+Our two options were the sides of the neck and the spaces between the ribs. I proposed running a separate channel for water alongside the pulmonary vessels. That gave us a place for gas exchange close to the blood supply and room for several gill openings on each side of the chest.
 
-I used SolidWorks and Tinkercad to design the channels and the openings between the ribs. One idea we explored was whether the muscles between the ribs could open and close those outlets.
+I used SolidWorks and Tinkercad to design the channels and the gill openings between the ribs. One idea we explored was whether the muscles between the ribs could open and close those passages.
 
 ## The route through the model
 
 1. **Intake.** With the epiglottis closing off the airway, contractions of the oesophagus would move water from the mouth to a separate duct at T4. We called it the *hydrosophagus*. At T6 it would divide into left and right channels, the *aqueducts*.
 2. **Gas exchange.** The channels would branch into fine tubes alongside the pulmonary vessels. As in fish gills, water and blood would flow in opposite directions. The resulting difference in oxygen partial pressure would allow oxygen to diffuse across a thin membrane into the blood.
-3. **Drainage.** The branches would rejoin between the lungs. Water would then flow down and out through narrow openings between the ribs, which we called *meshes*.
+3. **Drainage.** The branches would rejoin between the lungs. Water would then flow down and out through narrow gill openings between the ribs, which we called *meshes*.
 
 ## Why we painted a transparent model
 
@@ -56,13 +56,13 @@ We ended up painting the tubes green, red or blue, keeping each route the same c
 
 처음에 후보로 꼽은 곳은 목 양옆과 갈비뼈 사이였습니다. 저는 폐혈관 바로 옆에 물이 흐르는 관을 따로 두자고 제안했습니다. 그러면 물과 혈액이 가까이 지나는 곳에 산소 교환면을 두고, 양쪽 갈비뼈 사이 여러 곳으로 물을 내보낼 수 있습니다.
 
-관의 모양과 갈비뼈 사이의 배출구는 제가 SolidWorks와 Tinkercad로 설계했습니다. 갈비뼈 사이의 근육이 움직일 때 배출구도 함께 열리고 닫히게 하는 방법을 팀원들과 구상했습니다.
+폐혈관을 따라 이어지는 유로와 늑골 사이의 아가미 개구부는 제가 SolidWorks와 Tinkercad로 설계했습니다. 갈비뼈 사이의 근육이 움직일 때 개구부도 함께 열리고 닫히게 하는 방법을 팀원들과 구상했습니다.
 
 ### 모형에서 물이 흐르는 경로
 
 1. **유입**　후두개가 기도 입구를 막으면 입으로 들어온 물은 식도의 연동운동을 따라 내려갑니다. 제4흉추(T4) 높이에서 식도와 갈라지는 관을 *hydrosophagus*라고 이름 붙였습니다. 이 관은 제6흉추(T6) 높이에서 좌우 수관(*aqueducts*)으로 나뉩니다.
 2. **산소 교환**　수관은 폐혈관 옆에서 여러 가느다란 관으로 갈라집니다. 물고기의 아가미처럼 물과 혈액이 서로 반대 방향으로 흐른다고 가정했습니다. 이렇게 산소 분압 차가 유지되면 물에 녹아 있던 산소가 얇은 막을 지나 혈액으로 확산할 수 있습니다.
-3. **배출**　여러 갈래로 나뉘었던 물길이 양쪽 폐 사이에서 다시 합쳐집니다. 물은 아래로 흘러 늑골 사이의 가느다란 틈으로 빠져나갑니다. 이 배출구에는 *meshes*라는 이름을 붙였습니다.
+3. **배출**　여러 갈래로 나뉘었던 물길이 양쪽 폐 사이에서 다시 합쳐집니다. 물은 아래로 흘러 늑골 사이의 가느다란 틈으로 빠져나갑니다. 이 아가미 개구부에는 *meshes*라는 이름을 붙였습니다.
 
 ### 투명한 모형에 다시 색을 칠한 이유
 
