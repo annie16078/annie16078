@@ -126,9 +126,8 @@ footer .shell{padding:18px 0;justify-content:flex-end}
       <article class="research">
   <div>
     <div class="label"><time datetime="2026-04">2026.04</time></div>
-    <h3><a href="https://github.com/annie16078/annie16078/tree/main/dissertation"><span lang="en">Kinetic modelling of radioligand uptake for targeted alpha therapy</span><span lang="ko">신경내분비종양 표적 알파 치료를 위한 동역학 모델 개발</span></a></h3>
-    <p><span lang="en">I built kinetic models in MATLAB SimBiology to study how a radioligand binds to receptors and enters tumour cells.</span><span lang="ko">MATLAB SimBiology로 방사성 리간드의 수용체 결합과 세포 내 이동을 설명하는 동역학 모델을 구축했습니다.</span></p>
-    <p style="margin-top:.6em"><span lang="en">I fitted the models to data from two cell lines, BON1+SSTR2 and AR42J, to estimate rate constants and derive time–activity curves for the cell membrane, cytoplasm and nucleus.</span><span lang="ko">두 세포주의 실험값으로 속도 상수를 추정하고 세포막·세포질·핵의 시간별 방사능 곡선을 도출했습니다.</span></p>
+    <h3><a href="https://github.com/annie16078/annie16078/tree/main/dissertation"><span lang="en">Kinetic modelling of radioligand uptake in neuroendocrine tumours for targeted alpha therapy</span><span lang="ko">신경내분비종양 표적 알파 치료를 위한 동역학 모델 개발</span></a></h3>
+    <p><span lang="en">Using data from two cell lines, I fitted kinetic models of receptor binding and intracellular transport in MATLAB SimBiology to estimate rate constants and plot the radioligand’s time–activity curves for the cell membrane, cytoplasm and nucleus.</span><span lang="ko">MATLAB SimBiology로 방사성 리간드의 수용체 결합과 세포 내 이동을 설명하는 동역학 모델을 구축하고, 두 세포주의 실험값으로 속도 상수를 추정해 세포막·세포질·핵의 시간별 방사능 곡선을 도출했습니다.</span></p>
     <div class="tags">MATLAB · SimBiology · <span lang="en">Kinetic modelling · Parameter estimation</span><span lang="ko">동역학 모델링 · 매개변수 추정</span></div>
     <div class="resources">
       <a href="https://github.com/annie16078/annie16078/tree/main/dissertation"><span lang="en">Research notes</span><span lang="ko">연구 내용</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
@@ -144,7 +143,7 @@ footer .shell{padding:18px 0;justify-content:flex-end}
   <div>
     <div class="label"><span lang="en">Sensors and control</span><span lang="ko">센서 기반 장치 제어</span></div>
     <h3><a href="https://github.com/annie16078/annie16078/tree/main/arduino-environment-monitor"><span lang="en">Indoor environment monitor</span><span lang="ko">실내 환경 모니터링 장치</span></a></h3>
-    <p><span lang="en">This monitor shows temperature, humidity, light and gas readings on a single display. I connected the sensors to an Arduino Mega and wrote the C++ code that logs readings and controls the warning light and fan.</span><span lang="ko">실내 환경을 한 화면에서 확인하고 가스 센서값에 따라 자동으로 환기하는 장치입니다. Arduino Mega에 온습도 센서와 광저항, 가스 센서를 연결하고 C++로 팬 제어와 측정값 저장을 구현했습니다.</span></p>
+    <p><span lang="en">The monitor brings temperature, humidity, light and gas readings together on one screen. C++ code on an Arduino Mega logs the readings and starts a fan when the gas sensor reaches a set threshold.</span><span lang="ko">온도와 습도, 밝기, 가스 센서값을 한눈에 볼 수 있는 실내 환경 모니터입니다. Arduino Mega에서 C++ 코드로 측정값을 저장하고 가스 센서값이 기준에 이르면 환기 팬을 켭니다.</span></p>
     <div class="tags">Arduino Mega 2560 · C++ · Fritzing</div>
     <div class="resources">
       <a href="https://github.com/annie16078/annie16078/tree/main/arduino-environment-monitor"><span lang="en">View project</span><span lang="ko">프로젝트 보기</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
@@ -157,7 +156,7 @@ footer .shell{padding:18px 0;justify-content:flex-end}
   <div>
     <div class="label"><span lang="en">Medical imaging</span><span lang="ko">의료영상</span></div>
     <h3><a href="https://github.com/annie16078/annie16078/tree/main/3d-shoulder-fracture-visualisation"><span lang="en">BoneVoyage · A 3D view of a shoulder fracture</span><span lang="ko">BoneVoyage · 어깨 골절 3D 시각화</span></a></h3>
-    <p><span lang="en">BoneVoyage lets you examine a shoulder fracture in 3D before surgery. I built the controls in Unity so you can move and rotate individual bone fragments from a CT scan and zoom in on surfaces that were hidden.</span><span lang="ko">환자의 CT 영상을 바탕으로 골절 부위를 3D로 재구성해 수술 전에 살펴볼 수 있도록 만든 뷰어입니다. Unity에서 골편을 하나씩 옮기고 돌려 서로 맞닿아 있던 골절면까지 확대해 볼 수 있게 했습니다.</span></p>
+    <p><span lang="en">BoneVoyage turns a CT scan into a 3D view of a shoulder fracture for preoperative planning. In the Unity viewer, you can move fragments apart, rotate them and zoom in on the newly exposed surfaces.</span><span lang="ko">수술 전에 어깨 골절 부위를 살펴볼 수 있도록 환자의 CT 영상으로 만든 3D 뷰어입니다. Unity에서 골편을 하나씩 옮기거나 돌리면서 맞닿아 있던 골절면까지 확대해 볼 수 있습니다.</span></p>
     <div class="tags">Unity · 3D Slicer · Blender · CT</div>
     <div class="resources">
       <a href="https://github.com/annie16078/annie16078/tree/main/3d-shoulder-fracture-visualisation"><span lang="en">View project</span><span lang="ko">프로젝트 보기</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
@@ -170,7 +169,7 @@ footer .shell{padding:18px 0;justify-content:flex-end}
   <div>
     <div class="label"><span lang="en">Data analysis</span><span lang="ko">데이터 분석</span></div>
     <h3><a href="https://github.com/annie16078/annie16078/tree/main/breast-cancer-recurrence-prediction"><span lang="en">Comparing models for breast cancer recurrence</span><span lang="ko">유방암 재발 예측 모델 비교</span></a></h3>
-    <p><span lang="en">I built a Python notebook to compare four models for predicting breast cancer recurrence. Each model uses the same five folds of patient records so you can compare the types of errors they make.</span><span lang="ko">Python과 scikit-learn으로 유방암 재발을 예측하는 네 가지 분류 모델을 구현했습니다. 같은 데이터로 5겹 교차검증을 거쳐 모델별 예측과 오분류 유형을 비교할 수 있는 노트북을 만들었습니다.</span></p>
+    <p><span lang="en">I compared four breast cancer recurrence models in Python using the same five cross-validation folds in scikit-learn. The notebook shows how often each model missed a recurrence or raised a false alarm.</span><span lang="ko">Python과 scikit-learn으로 네 가지 유방암 재발 예측 모델을 같은 조건에서 5겹 교차검증했습니다. 분석 노트북에서는 각 모델이 재발을 놓친 건수와 재발로 잘못 판단한 건수를 나란히 볼 수 있습니다.</span></p>
     <div class="tags">Python · scikit-learn · NumPy</div>
     <div class="resources">
       <a href="https://github.com/annie16078/annie16078/tree/main/breast-cancer-recurrence-prediction"><span lang="en">View project</span><span lang="ko">프로젝트 보기</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
@@ -183,7 +182,7 @@ footer .shell{padding:18px 0;justify-content:flex-end}
   <div>
     <div class="label"><span lang="en">Anatomical design</span><span lang="ko">해부 모형 설계</span></div>
     <h3><a href="https://github.com/annie16078/annie16078/tree/main/human-gill-3d-printing"><span lang="en">Human Gill · A 3D-printed model of underwater breathing</span><span lang="ko">Human Gill · 수중 호흡을 가정한 3D 프린팅 해부 모형</span></a></h3>
-    <p><span lang="en">I used SolidWorks and Tinkercad to design water channels and gill openings for an anatomy exhibit. The 3D-printed rib cage and lungs show where the gills would sit and how water might flow through the chest.</span><span lang="ko">SolidWorks와 Tinkercad를 활용해 폐혈관을 따라 형성되는 유로와 늑골 사이의 아가미 개구부를 설계했습니다. 3D 프린팅을 통해 설계안을 실체화하고, 흉곽과 폐 모형에 물의 이동 경로를 색으로 구분해 표시했습니다.</span></p>
+    <p><span lang="en">I used SolidWorks and Tinkercad to design water channels alongside the pulmonary vessels and gill openings between the ribs. Colour-coded paths on the 3D-printed rib cage and lungs show how water would flow.</span><span lang="ko">SolidWorks와 Tinkercad를 활용해 폐혈관을 따라 형성되는 유로와 늑골 사이의 아가미 개구부를 설계했습니다. 3D 프린팅을 통해 설계안을 실체화하고, 흉곽과 폐 모형에 물의 이동 경로를 색으로 구분해 표시했습니다.</span></p>
     <div class="tags"><span lang="en">SolidWorks · Tinkercad · 3D printing</span><span lang="ko">SolidWorks · Tinkercad · 3D 프린팅</span></div>
     <div class="resources">
       <a href="https://github.com/annie16078/annie16078/tree/main/human-gill-3d-printing"><span lang="en">View project</span><span lang="ko">프로젝트 보기</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
