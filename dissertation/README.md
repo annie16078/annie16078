@@ -8,7 +8,7 @@
 
 Two cells could take up the same amount of a radioligand and still differ in where it ends up. That distinction matters for targeted alpha therapy because alpha particles travel such short distances. For my dissertation, I wanted to know how much of the activity stayed at the cell surface and how much moved into the cytoplasm or the nucleus.
 
-I worked with measurements of ²⁰³Pb-labelled VMT-α-NET from two cell lines, BON1+SSTR2 and AR42J. Both express the SSTR2 receptor that the radioligand binds to. The lab supplied the experimental data. My part was to build and fit the models in MATLAB SimBiology.
+I worked with measurements of ²⁰³Pb-labelled VMT-α-NET from two cell lines, BON1+SSTR2 and AR42J. Both express the SSTR2 receptor that the radioligand binds to. I used the lab’s measurements to build and fit kinetic models in MATLAB SimBiology.
 
 ## What the uptake curve could tell me
 
@@ -42,7 +42,7 @@ To get those percentages, I took the area under each modelled activity curve and
 
 방사성의약품의 총흡수량만 보면 약물이 세포막에 머물렀는지, 핵까지 들어갔는지 구분하기 어렵습니다. 알파 입자는 이동 거리가 짧아 약물이 머무는 위치가 중요합니다. 그래서 졸업연구에서는 세포막과 세포질, 핵을 나눠 각 부위에 방사능이 얼마나 누적되는지 추정해 봤습니다.
 
-연구실에서 제공한 자료에는 두 세포주(BON1+SSTR2, AR42J)가 ²⁰³Pb로 표지한 VMT-α-NET을 시간에 따라 얼마나 흡수하는지 담겨 있습니다. 두 세포주 모두 이 약물이 결합하는 SSTR2 수용체를 발현합니다. 저는 이 자료를 가지고 MATLAB SimBiology에서 동역학 모델을 만들었습니다.
+연구실에서 제공한 자료에는 두 세포주(BON1+SSTR2, AR42J)가 ²⁰³Pb로 표지한 VMT-α-NET을 시간에 따라 얼마나 흡수하는지 담겨 있습니다. 두 세포주 모두 이 약물이 결합하는 SSTR2 수용체를 발현합니다. 이 측정값을 바탕으로 MATLAB SimBiology에서 동역학 모델을 만들고 실험값에 맞춰 매개변수를 추정했습니다.
 
 ### 측정값이 작은 구간을 다시 살펴본 이유
 
